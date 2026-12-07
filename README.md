@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./docs/img/qrcode-expo.png"
+  <img src="./docs/img/qrcode.png"
        width="250"
        alt="QR Code do Expo Snack">
 </p>
